@@ -1,0 +1,521 @@
+Order_ID,Customer_Name,Gender,Country,Age,Order_Date,Sales
+1001,David Brown,female,Canada,30,28-05-2023,400.25
+1002,Chen Wei,M,China,25,15-05-2023,
+1003,Amit Sharma,F,USA,45,02-05-2023,
+1004,David Brown,Female,united states,35,08-05-2023,
+1005,Ali Khan,Male,india,45,06-05-2023,300.75
+1006,Amit Sharma,Female,USA,35,07-05-2023,400.25
+1007,Amit Sharma,F,USA,40,30-05-2023,300.75
+1008,David Brown,F,India,45,11-05-2023,100
+1009,Maria Garcia,F,China,40,31-05-2023,
+1010,Ali Khan,Female,india,30,18-05-2023,300.75
+1011,David Brown,F,Canada,30,03-05-2023,300.75
+1012,Ali Khan,female,Canada,25,08-05-2023,100
+1013,Ali Khan,Female,Canada,45,03-05-2023,200.5
+1014,Amit Sharma,F,china,40,19-05-2023,400.25
+1015,Chen Wei,female,china,35,11-05-2023,200.5
+1016,Ali Khan,M,united states,30,05-05-2023,
+1017,Sara Lee,F,india,30,10-05-2023,300.75
+1018,Amit Sharma,Female,Canada,35,30-05-2023,100
+1019,Maria Garcia,male,china,40,22-05-2023,100
+1020,Chen Wei,F,united states,40,18-05-2023,400.25
+1021,Sara Lee,male,China,45,27-05-2023,200.5
+1022,Sara Lee,female,united states,45,22-05-2023,400.25
+1023,Maria Garcia,M,china,,22-05-2023,300.75
+1024,Chen Wei,Male,India,,19-05-2023,400.25
+1025,Amit Sharma,M,India,25,31-05-2023,100
+1026,John Smith,F,Canada,30,13-05-2023,100
+1027,Chen Wei,male,India,45,09-05-2023,
+1028,Maria Garcia,male,Canada,40,21-05-2023,
+1029,Sara Lee,Female,Canada,35,03-05-2023,300.75
+1030,Amit Sharma,male,china,40,26-05-2023,200.5
+1031,Chen Wei,Female,India,30,17-05-2023,400.25
+1032,John Smith,female,Canada,,27-05-2023,300.75
+1033,John Smith,Male,india,40,22-05-2023,
+1034,Ali Khan,F,China,25,23-05-2023,400.25
+1035,Ali Khan,Female,united states,30,24-05-2023,
+1036,David Brown,Male,united states,,25-05-2023,400.25
+1037,Maria Garcia,male,china,35,21-05-2023,200.5
+1038,Chen Wei,male,India,,04-05-2023,300.75
+1039,Chen Wei,Male,India,25,24-05-2023,400.25
+1040,David Brown,male,Canada,30,01-05-2023,100
+1041,Sara Lee,female,USA,35,20-05-2023,100
+1042,Sara Lee,female,Canada,25,18-05-2023,400.25
+1043,David Brown,Male,China,,25-05-2023,400.25
+1044,Sara Lee,Female,india,25,31-05-2023,400.25
+1045,Ali Khan,Female,united states,30,09-05-2023,100
+1046,Chen Wei,Male,Canada,45,10-05-2023,100
+1047,David Brown,Female,USA,25,07-05-2023,400.25
+1048,Chen Wei,Female,USA,25,23-05-2023,
+1049,John Smith,female,Canada,,20-05-2023,
+1050,Ali Khan,Female,china,,25-05-2023,200.5
+1051,Amit Sharma,M,united states,35,05-05-2023,300.75
+1052,Ali Khan,F,china,,02-05-2023,
+1053,David Brown,male,india,40,19-05-2023,100
+1054,Amit Sharma,M,USA,30,09-05-2023,
+1055,John Smith,Female,USA,30,03-05-2023,200.5
+1056,David Brown,female,China,45,17-05-2023,200.5
+1057,Maria Garcia,Male,india,45,27-05-2023,300.75
+1058,Chen Wei,Female,USA,30,07-05-2023,
+1059,John Smith,female,india,45,01-05-2023,100
+1060,Chen Wei,F,united states,35,27-05-2023,100
+1061,Sara Lee,Female,India,,10-05-2023,400.25
+1062,Maria Garcia,Male,USA,30,08-05-2023,100
+1063,Maria Garcia,female,China,45,27-05-2023,300.75
+1064,John Smith,female,united states,30,20-05-2023,300.75
+1065,Maria Garcia,female,Canada,40,19-05-2023,100
+1066,Amit Sharma,F,india,25,29-05-2023,100
+1067,Maria Garcia,Female,Canada,,16-05-2023,400.25
+1068,Chen Wei,F,china,30,13-05-2023,100
+1069,Chen Wei,male,united states,25,25-05-2023,400.25
+1070,David Brown,male,Canada,45,02-05-2023,400.25
+1071,Chen Wei,Female,USA,25,13-05-2023,100
+1072,David Brown,F,india,,28-05-2023,200.5
+1073,Chen Wei,Male,India,30,07-05-2023,200.5
+1074,Amit Sharma,female,united states,40,19-05-2023,400.25
+1075,David Brown,female,USA,45,01-05-2023,100
+1076,Ali Khan,Female,China,30,24-05-2023,200.5
+1077,Sara Lee,male,china,,25-05-2023,100
+1078,John Smith,male,india,45,28-05-2023,100
+1079,Chen Wei,female,united states,35,25-05-2023,100
+1080,Maria Garcia,Female,united states,25,23-05-2023,
+1081,Chen Wei,F,India,,19-05-2023,100
+1082,Maria Garcia,male,India,35,22-05-2023,
+1083,Sara Lee,F,China,30,28-05-2023,400.25
+1084,Sara Lee,male,china,40,06-05-2023,200.5
+1085,Sara Lee,male,China,45,24-05-2023,200.5
+1086,Maria Garcia,M,USA,25,12-05-2023,200.5
+1087,Chen Wei,male,USA,45,15-05-2023,200.5
+1088,Sara Lee,Male,China,30,01-05-2023,200.5
+1089,Amit Sharma,Female,china,45,22-05-2023,200.5
+1090,David Brown,Female,China,25,18-05-2023,200.5
+1091,Maria Garcia,F,china,30,08-05-2023,400.25
+1092,Maria Garcia,male,china,45,21-05-2023,100
+1093,Chen Wei,Male,Canada,40,24-05-2023,300.75
+1094,Maria Garcia,F,india,,20-05-2023,
+1095,Maria Garcia,M,china,30,10-05-2023,300.75
+1096,Sara Lee,F,India,,26-05-2023,300.75
+1097,Chen Wei,F,china,30,17-05-2023,100
+1098,Sara Lee,male,china,40,29-05-2023,100
+1099,David Brown,M,china,,06-05-2023,100
+1100,David Brown,F,Canada,35,18-05-2023,200.5
+1101,Sara Lee,Male,Canada,25,23-05-2023,400.25
+1102,David Brown,Male,USA,35,08-05-2023,200.5
+1103,Chen Wei,Female,Canada,45,11-05-2023,400.25
+1104,John Smith,M,India,40,14-05-2023,400.25
+1105,Sara Lee,M,India,35,18-05-2023,300.75
+1106,Amit Sharma,Female,Canada,30,12-05-2023,300.75
+1107,Amit Sharma,F,China,45,25-05-2023,400.25
+1108,Maria Garcia,M,india,45,15-05-2023,400.25
+1109,David Brown,Male,Canada,35,18-05-2023,200.5
+1110,Amit Sharma,Male,china,35,24-05-2023,200.5
+1111,Maria Garcia,male,united states,40,11-05-2023,300.75
+1112,John Smith,M,india,25,21-05-2023,100
+1113,Chen Wei,F,india,35,01-05-2023,400.25
+1114,Chen Wei,Female,India,35,28-05-2023,200.5
+1115,Chen Wei,Female,india,,13-05-2023,300.75
+1116,Amit Sharma,F,Canada,30,11-05-2023,200.5
+1117,John Smith,female,china,,08-05-2023,400.25
+1118,Amit Sharma,male,china,,14-05-2023,400.25
+1119,David Brown,Female,USA,45,31-05-2023,
+1120,Amit Sharma,M,china,25,04-05-2023,100
+1121,John Smith,male,china,30,27-05-2023,
+1122,John Smith,M,India,40,23-05-2023,300.75
+1123,David Brown,Male,china,40,18-05-2023,200.5
+1124,John Smith,male,USA,35,09-05-2023,300.75
+1125,John Smith,Female,united states,35,28-05-2023,400.25
+1126,Chen Wei,male,Canada,40,22-05-2023,
+1127,David Brown,male,India,35,16-05-2023,
+1128,Ali Khan,male,united states,25,11-05-2023,
+1129,Ali Khan,female,India,,12-05-2023,300.75
+1130,John Smith,male,China,35,21-05-2023,400.25
+1131,Ali Khan,M,india,45,19-05-2023,200.5
+1132,Ali Khan,Male,China,35,23-05-2023,200.5
+1133,John Smith,F,china,30,01-05-2023,300.75
+1134,Ali Khan,male,united states,25,26-05-2023,
+1135,Amit Sharma,Female,china,30,15-05-2023,100
+1136,Maria Garcia,male,india,30,01-05-2023,300.75
+1137,David Brown,Female,India,45,31-05-2023,300.75
+1138,Maria Garcia,M,india,25,11-05-2023,400.25
+1139,John Smith,Female,USA,25,06-05-2023,200.5
+1140,Chen Wei,F,india,25,19-05-2023,300.75
+1141,David Brown,Male,USA,25,30-05-2023,300.75
+1142,John Smith,Female,india,25,01-05-2023,
+1143,Chen Wei,Female,Canada,45,14-05-2023,
+1144,Maria Garcia,Male,USA,35,30-05-2023,100
+1145,John Smith,F,united states,30,11-05-2023,400.25
+1146,David Brown,male,china,25,22-05-2023,100
+1147,David Brown,Female,china,35,18-05-2023,
+1148,Sara Lee,Male,China,35,08-05-2023,200.5
+1149,Amit Sharma,M,china,30,29-05-2023,
+1150,Ali Khan,Male,India,45,30-05-2023,400.25
+1151,Chen Wei,M,Canada,40,29-05-2023,
+1152,Sara Lee,F,india,40,06-05-2023,400.25
+1153,Ali Khan,male,China,35,20-05-2023,400.25
+1154,Ali Khan,Male,India,,21-05-2023,400.25
+1155,John Smith,female,India,,17-05-2023,400.25
+1156,Ali Khan,Female,USA,30,15-05-2023,400.25
+1157,Amit Sharma,F,china,40,20-05-2023,200.5
+1158,David Brown,Male,united states,35,06-05-2023,100
+1159,Sara Lee,Female,united states,45,22-05-2023,300.75
+1160,Ali Khan,Male,China,40,25-05-2023,100
+1161,John Smith,M,Canada,35,25-05-2023,400.25
+1162,Amit Sharma,Male,united states,35,27-05-2023,200.5
+1163,Maria Garcia,female,india,25,22-05-2023,
+1164,David Brown,Male,united states,45,15-05-2023,200.5
+1165,David Brown,Male,China,25,14-05-2023,400.25
+1166,Sara Lee,female,united states,30,04-05-2023,200.5
+1167,David Brown,F,india,25,27-05-2023,200.5
+1168,Ali Khan,Male,USA,25,02-05-2023,400.25
+1169,John Smith,female,Canada,40,26-05-2023,200.5
+1170,David Brown,Female,China,,16-05-2023,300.75
+1171,David Brown,M,USA,35,16-05-2023,300.75
+1172,Maria Garcia,M,USA,45,04-05-2023,200.5
+1173,Maria Garcia,Male,USA,25,21-05-2023,
+1174,Chen Wei,F,India,45,23-05-2023,400.25
+1175,Amit Sharma,F,Canada,,04-05-2023,300.75
+1176,Ali Khan,Female,china,,18-05-2023,
+1177,David Brown,Male,Canada,25,16-05-2023,200.5
+1178,David Brown,M,India,30,01-05-2023,
+1179,John Smith,F,china,25,16-05-2023,100
+1180,Chen Wei,Male,Canada,40,17-05-2023,300.75
+1181,Amit Sharma,F,USA,35,27-05-2023,200.5
+1182,Chen Wei,female,China,30,17-05-2023,400.25
+1183,Sara Lee,F,china,25,24-05-2023,200.5
+1184,Amit Sharma,M,india,45,29-05-2023,400.25
+1185,David Brown,male,india,30,20-05-2023,200.5
+1186,David Brown,Female,united states,30,17-05-2023,
+1187,Amit Sharma,Female,china,25,12-05-2023,
+1188,David Brown,M,China,30,02-05-2023,
+1189,Ali Khan,F,India,45,12-05-2023,100
+1190,Amit Sharma,Male,USA,,15-05-2023,400.25
+1191,Chen Wei,F,united states,30,08-05-2023,
+1192,Amit Sharma,M,india,,02-05-2023,100
+1193,David Brown,Female,India,45,25-05-2023,400.25
+1194,Ali Khan,F,India,25,22-05-2023,200.5
+1195,Ali Khan,Female,USA,35,02-05-2023,100
+1196,Sara Lee,Male,china,30,21-05-2023,300.75
+1197,Chen Wei,Female,india,35,22-05-2023,100
+1198,Maria Garcia,Female,China,45,18-05-2023,100
+1199,Maria Garcia,male,India,30,26-05-2023,400.25
+1200,Amit Sharma,male,USA,,02-05-2023,200.5
+1201,Sara Lee,female,China,40,28-05-2023,300.75
+1202,John Smith,male,china,35,25-05-2023,
+1203,Amit Sharma,Female,india,30,28-05-2023,
+1204,Sara Lee,M,china,35,30-05-2023,100
+1205,Chen Wei,Female,India,30,27-05-2023,400.25
+1206,Chen Wei,M,China,25,11-05-2023,400.25
+1207,Chen Wei,M,China,,29-05-2023,
+1208,Chen Wei,male,China,35,03-05-2023,300.75
+1209,Chen Wei,F,India,40,18-05-2023,200.5
+1210,Sara Lee,Male,India,40,20-05-2023,300.75
+1211,Sara Lee,male,china,45,26-05-2023,200.5
+1212,Ali Khan,male,united states,30,31-05-2023,
+1213,Maria Garcia,F,china,35,11-05-2023,200.5
+1214,David Brown,Male,india,45,29-05-2023,400.25
+1215,Chen Wei,Female,USA,35,13-05-2023,100
+1216,John Smith,female,China,30,01-05-2023,100
+1217,David Brown,female,united states,40,15-05-2023,
+1218,Sara Lee,Female,USA,25,17-05-2023,400.25
+1219,John Smith,male,united states,40,10-05-2023,300.75
+1220,John Smith,Male,Canada,45,26-05-2023,400.25
+1221,John Smith,male,china,,06-05-2023,100
+1222,Ali Khan,M,India,25,15-05-2023,100
+1223,Sara Lee,male,China,45,12-05-2023,400.25
+1224,John Smith,male,china,30,06-05-2023,400.25
+1225,Chen Wei,Female,USA,25,14-05-2023,100
+1226,Amit Sharma,Female,Canada,45,05-05-2023,300.75
+1227,John Smith,Female,Canada,30,13-05-2023,
+1228,Ali Khan,female,Canada,40,09-05-2023,
+1229,David Brown,M,USA,,05-05-2023,400.25
+1230,Sara Lee,Female,USA,30,05-05-2023,
+1231,Ali Khan,Male,USA,35,13-05-2023,100
+1232,John Smith,female,USA,30,13-05-2023,100
+1233,Sara Lee,F,Canada,30,12-05-2023,400.25
+1234,Amit Sharma,Male,Canada,,08-05-2023,400.25
+1235,John Smith,Male,united states,35,06-05-2023,400.25
+1236,Ali Khan,Female,china,45,03-05-2023,300.75
+1237,Maria Garcia,F,China,45,13-05-2023,
+1238,Chen Wei,F,India,30,03-05-2023,400.25
+1239,David Brown,female,Canada,35,03-05-2023,200.5
+1240,Ali Khan,F,India,35,03-05-2023,200.5
+1241,Sara Lee,M,china,,29-05-2023,100
+1242,John Smith,Female,china,40,03-05-2023,
+1243,Chen Wei,F,India,45,22-05-2023,400.25
+1244,John Smith,female,Canada,,20-05-2023,200.5
+1245,Sara Lee,M,India,25,21-05-2023,
+1246,John Smith,male,united states,45,27-05-2023,100
+1247,Maria Garcia,male,india,,27-05-2023,300.75
+1248,Chen Wei,M,Canada,45,31-05-2023,
+1249,Chen Wei,female,Canada,40,31-05-2023,
+1250,Sara Lee,M,China,25,23-05-2023,300.75
+1251,David Brown,Female,USA,40,31-05-2023,
+1252,Maria Garcia,Female,india,25,15-05-2023,100
+1253,Ali Khan,male,china,30,17-05-2023,100
+1254,John Smith,F,Canada,,31-05-2023,300.75
+1255,Amit Sharma,female,India,25,16-05-2023,400.25
+1256,John Smith,male,india,40,19-05-2023,200.5
+1257,John Smith,F,China,45,25-05-2023,400.25
+1258,Ali Khan,F,china,25,04-05-2023,
+1259,John Smith,Female,USA,,10-05-2023,200.5
+1260,Maria Garcia,Male,USA,25,03-05-2023,300.75
+1261,Maria Garcia,Male,China,35,24-05-2023,300.75
+1262,Chen Wei,M,China,45,23-05-2023,200.5
+1263,Sara Lee,Female,India,,29-05-2023,100
+1264,David Brown,F,Canada,,10-05-2023,200.5
+1265,Amit Sharma,female,USA,30,08-05-2023,
+1266,John Smith,Male,china,40,10-05-2023,100
+1267,John Smith,F,india,30,19-05-2023,300.75
+1268,Ali Khan,Male,china,,25-05-2023,200.5
+1269,Sara Lee,Male,united states,45,25-05-2023,400.25
+1270,Maria Garcia,Male,united states,25,12-05-2023,400.25
+1271,Amit Sharma,female,China,25,15-05-2023,
+1272,Chen Wei,Female,India,45,29-05-2023,400.25
+1273,Maria Garcia,female,united states,,20-05-2023,200.5
+1274,Sara Lee,male,USA,25,01-05-2023,200.5
+1275,David Brown,F,china,25,15-05-2023,400.25
+1276,Chen Wei,Female,china,25,26-05-2023,200.5
+1277,David Brown,Female,China,40,15-05-2023,
+1278,Ali Khan,Female,Canada,40,18-05-2023,100
+1279,Ali Khan,Female,Canada,35,21-05-2023,
+1280,John Smith,female,india,30,16-05-2023,
+1281,David Brown,Female,China,45,13-05-2023,200.5
+1282,Sara Lee,M,india,45,01-05-2023,100
+1283,Amit Sharma,F,Canada,45,11-05-2023,200.5
+1284,Chen Wei,Female,China,35,04-05-2023,300.75
+1285,Maria Garcia,F,China,40,19-05-2023,200.5
+1286,Sara Lee,M,China,,08-05-2023,200.5
+1287,Sara Lee,M,Canada,,08-05-2023,200.5
+1288,Ali Khan,F,india,35,08-05-2023,100
+1289,David Brown,Male,india,,14-05-2023,200.5
+1290,John Smith,male,China,45,30-05-2023,100
+1291,John Smith,Male,united states,30,20-05-2023,400.25
+1292,Chen Wei,Male,India,25,10-05-2023,300.75
+1293,Ali Khan,female,Canada,40,23-05-2023,100
+1294,Sara Lee,Male,India,40,01-05-2023,400.25
+1295,Amit Sharma,Female,India,35,26-05-2023,100
+1296,Ali Khan,female,india,40,10-05-2023,100
+1297,Chen Wei,female,india,45,02-05-2023,300.75
+1298,Chen Wei,M,united states,,23-05-2023,
+1299,Ali Khan,Male,India,45,31-05-2023,
+1300,Chen Wei,M,India,35,19-05-2023,100
+1301,Ali Khan,F,China,45,13-05-2023,200.5
+1302,Maria Garcia,male,india,,13-05-2023,400.25
+1303,Ali Khan,female,India,30,28-05-2023,200.5
+1304,David Brown,F,china,35,07-05-2023,200.5
+1305,Ali Khan,F,united states,30,16-05-2023,100
+1306,Chen Wei,Female,china,25,31-05-2023,100
+1307,David Brown,male,china,30,21-05-2023,100
+1308,Chen Wei,F,Canada,25,16-05-2023,100
+1309,John Smith,F,Canada,25,22-05-2023,
+1310,John Smith,male,united states,30,07-05-2023,100
+1311,David Brown,male,china,35,13-05-2023,
+1312,Maria Garcia,F,India,,24-05-2023,
+1313,John Smith,male,india,45,24-05-2023,100
+1314,Ali Khan,F,united states,45,14-05-2023,300.75
+1315,Chen Wei,F,China,,21-05-2023,400.25
+1316,John Smith,Female,china,25,02-05-2023,200.5
+1317,John Smith,Male,united states,25,24-05-2023,
+1318,Maria Garcia,F,USA,35,20-05-2023,400.25
+1319,David Brown,M,USA,40,21-05-2023,300.75
+1320,David Brown,female,Canada,30,29-05-2023,200.5
+1321,Sara Lee,Male,india,25,23-05-2023,200.5
+1322,Maria Garcia,Male,India,45,23-05-2023,
+1323,Ali Khan,Male,india,35,04-05-2023,100
+1324,David Brown,Female,india,30,26-05-2023,300.75
+1325,Chen Wei,F,india,35,21-05-2023,
+1326,Maria Garcia,Female,india,30,30-05-2023,300.75
+1327,John Smith,F,China,30,13-05-2023,100
+1328,Chen Wei,Female,China,,07-05-2023,100
+1329,Chen Wei,Female,Canada,25,15-05-2023,
+1330,John Smith,female,united states,35,24-05-2023,100
+1331,Maria Garcia,M,USA,35,25-05-2023,400.25
+1332,John Smith,Female,india,,06-05-2023,200.5
+1333,Sara Lee,female,Canada,45,04-05-2023,
+1334,Chen Wei,male,united states,45,11-05-2023,300.75
+1335,Amit Sharma,M,USA,25,15-05-2023,400.25
+1336,Amit Sharma,Female,china,25,06-05-2023,
+1337,Ali Khan,Male,India,40,10-05-2023,100
+1338,David Brown,male,China,,17-05-2023,100
+1339,John Smith,male,china,45,05-05-2023,100
+1340,John Smith,female,USA,30,23-05-2023,100
+1341,Ali Khan,male,china,35,22-05-2023,300.75
+1342,Ali Khan,M,India,25,17-05-2023,400.25
+1343,Ali Khan,Female,Canada,35,20-05-2023,200.5
+1344,Chen Wei,Female,USA,35,01-05-2023,300.75
+1345,Sara Lee,Male,china,40,15-05-2023,300.75
+1346,John Smith,female,China,45,07-05-2023,200.5
+1347,Chen Wei,Male,China,25,09-05-2023,200.5
+1348,Ali Khan,male,united states,35,27-05-2023,100
+1349,John Smith,Male,china,25,31-05-2023,300.75
+1350,Chen Wei,M,india,30,30-05-2023,
+1351,Sara Lee,Female,china,40,28-05-2023,200.5
+1352,Chen Wei,male,Canada,30,19-05-2023,200.5
+1353,Sara Lee,Male,USA,25,12-05-2023,400.25
+1354,Ali Khan,female,USA,25,12-05-2023,
+1355,Sara Lee,M,Canada,45,21-05-2023,
+1356,John Smith,M,china,35,22-05-2023,200.5
+1357,Ali Khan,Male,Canada,35,21-05-2023,100
+1358,John Smith,Female,India,30,15-05-2023,400.25
+1359,Amit Sharma,Male,Canada,40,30-05-2023,
+1360,Maria Garcia,male,China,,22-05-2023,200.5
+1361,Sara Lee,Male,Canada,35,12-05-2023,
+1362,Maria Garcia,M,USA,45,12-05-2023,400.25
+1363,Maria Garcia,Male,China,30,07-05-2023,400.25
+1364,Sara Lee,Female,USA,30,28-05-2023,300.75
+1365,Ali Khan,female,united states,,15-05-2023,200.5
+1366,Amit Sharma,F,india,45,19-05-2023,400.25
+1367,John Smith,Male,USA,40,19-05-2023,300.75
+1368,Chen Wei,Female,China,45,10-05-2023,300.75
+1369,John Smith,Female,united states,40,02-05-2023,
+1370,Chen Wei,female,USA,45,25-05-2023,
+1371,John Smith,M,India,45,15-05-2023,300.75
+1372,Sara Lee,Female,Canada,25,28-05-2023,
+1373,Amit Sharma,Female,india,30,06-05-2023,400.25
+1374,Chen Wei,Female,USA,45,07-05-2023,100
+1375,David Brown,Female,united states,,29-05-2023,400.25
+1376,Ali Khan,male,India,45,26-05-2023,300.75
+1377,John Smith,male,china,35,19-05-2023,300.75
+1378,John Smith,M,united states,30,11-05-2023,400.25
+1379,Chen Wei,Male,Canada,35,08-05-2023,
+1380,Ali Khan,Female,united states,30,26-05-2023,
+1381,Ali Khan,female,India,35,17-05-2023,300.75
+1382,Sara Lee,Male,united states,45,05-05-2023,200.5
+1383,David Brown,female,India,45,21-05-2023,
+1384,Sara Lee,Male,USA,25,13-05-2023,400.25
+1385,Sara Lee,M,India,,05-05-2023,
+1386,Sara Lee,Female,India,35,10-05-2023,400.25
+1387,Sara Lee,Female,india,40,22-05-2023,300.75
+1388,Sara Lee,F,India,25,01-05-2023,
+1389,Amit Sharma,female,India,35,20-05-2023,400.25
+1390,Ali Khan,Male,china,35,21-05-2023,300.75
+1391,Sara Lee,Male,USA,25,17-05-2023,200.5
+1392,Ali Khan,male,Canada,45,28-05-2023,400.25
+1393,Ali Khan,F,india,35,08-05-2023,200.5
+1394,Maria Garcia,male,china,45,20-05-2023,200.5
+1395,Amit Sharma,male,China,25,17-05-2023,100
+1396,Sara Lee,male,USA,45,02-05-2023,
+1397,John Smith,female,USA,30,24-05-2023,400.25
+1398,Chen Wei,female,China,40,02-05-2023,200.5
+1399,David Brown,M,Canada,35,11-05-2023,100
+1400,John Smith,M,India,,30-05-2023,300.75
+1401,Amit Sharma,male,china,40,08-05-2023,400.25
+1402,Chen Wei,F,united states,45,11-05-2023,200.5
+1403,Amit Sharma,Male,india,35,04-05-2023,
+1404,Ali Khan,female,united states,45,02-05-2023,100
+1405,Chen Wei,F,China,30,24-05-2023,200.5
+1406,Ali Khan,Female,USA,25,07-05-2023,
+1407,John Smith,female,Canada,35,20-05-2023,200.5
+1408,John Smith,female,USA,30,27-05-2023,400.25
+1409,Chen Wei,M,india,30,13-05-2023,400.25
+1410,Chen Wei,Male,USA,35,19-05-2023,400.25
+1411,Sara Lee,Male,USA,45,07-05-2023,100
+1412,Amit Sharma,Female,india,,15-05-2023,400.25
+1413,Sara Lee,Female,china,30,15-05-2023,
+1414,Amit Sharma,female,china,40,27-05-2023,200.5
+1415,Sara Lee,male,india,30,12-05-2023,300.75
+1416,Ali Khan,M,Canada,,28-05-2023,
+1417,Chen Wei,M,China,45,08-05-2023,
+1418,John Smith,female,USA,45,23-05-2023,400.25
+1419,Amit Sharma,F,Canada,40,25-05-2023,100
+1420,Amit Sharma,male,USA,30,25-05-2023,200.5
+1421,John Smith,female,China,45,25-05-2023,100
+1422,Sara Lee,male,china,,26-05-2023,200.5
+1423,Amit Sharma,male,Canada,35,11-05-2023,200.5
+1424,David Brown,male,India,25,09-05-2023,100
+1425,Ali Khan,female,India,25,09-05-2023,
+1426,Chen Wei,M,India,25,30-05-2023,200.5
+1427,John Smith,M,china,30,10-05-2023,100
+1428,Chen Wei,male,china,40,20-05-2023,200.5
+1429,David Brown,F,China,45,09-05-2023,300.75
+1430,Amit Sharma,Male,USA,35,16-05-2023,
+1431,Amit Sharma,female,China,,25-05-2023,400.25
+1432,David Brown,Male,China,35,28-05-2023,200.5
+1433,John Smith,F,china,,07-05-2023,300.75
+1434,Ali Khan,female,India,30,06-05-2023,400.25
+1435,Maria Garcia,male,united states,25,24-05-2023,400.25
+1436,John Smith,M,USA,30,04-05-2023,200.5
+1437,Maria Garcia,Male,china,40,09-05-2023,100
+1438,David Brown,Female,India,40,20-05-2023,200.5
+1439,Sara Lee,Female,Canada,,22-05-2023,300.75
+1440,Maria Garcia,F,united states,45,18-05-2023,400.25
+1441,Ali Khan,male,united states,45,05-05-2023,200.5
+1442,Sara Lee,Male,china,,25-05-2023,100
+1443,Maria Garcia,male,india,40,04-05-2023,200.5
+1444,David Brown,Male,USA,40,07-05-2023,
+1445,Sara Lee,F,united states,40,29-05-2023,100
+1446,David Brown,F,china,30,27-05-2023,300.75
+1447,Maria Garcia,Female,china,40,27-05-2023,400.25
+1448,David Brown,male,India,35,21-05-2023,200.5
+1449,Ali Khan,female,Canada,25,18-05-2023,100
+1450,Maria Garcia,Female,india,40,26-05-2023,
+1451,Maria Garcia,male,USA,,28-05-2023,100
+1452,Maria Garcia,Female,China,25,24-05-2023,
+1453,John Smith,female,Canada,30,17-05-2023,300.75
+1454,John Smith,M,Canada,,22-05-2023,400.25
+1455,John Smith,M,India,25,04-05-2023,300.75
+1456,Ali Khan,M,united states,,21-05-2023,200.5
+1457,Sara Lee,M,united states,30,25-05-2023,100
+1458,David Brown,Male,India,35,27-05-2023,
+1459,Amit Sharma,M,china,30,29-05-2023,
+1460,Maria Garcia,female,united states,30,15-05-2023,100
+1461,David Brown,F,india,,15-05-2023,100
+1462,Maria Garcia,F,USA,45,02-05-2023,200.5
+1463,Ali Khan,Male,Canada,40,28-05-2023,300.75
+1464,Maria Garcia,M,Canada,40,06-05-2023,
+1465,John Smith,M,india,35,18-05-2023,200.5
+1466,Amit Sharma,M,united states,35,26-05-2023,300.75
+1467,Chen Wei,Female,Canada,40,13-05-2023,200.5
+1468,Maria Garcia,male,China,45,01-05-2023,
+1469,David Brown,Female,USA,40,30-05-2023,100
+1470,John Smith,male,USA,45,15-05-2023,100
+1471,Chen Wei,M,Canada,35,02-05-2023,300.75
+1472,Amit Sharma,M,India,25,25-05-2023,400.25
+1473,Chen Wei,Female,Canada,,10-05-2023,300.75
+1474,John Smith,Female,India,35,15-05-2023,400.25
+1475,Sara Lee,male,Canada,35,20-05-2023,200.5
+1476,Sara Lee,F,China,30,31-05-2023,200.5
+1477,Chen Wei,male,china,30,04-05-2023,
+1478,Ali Khan,Female,USA,30,19-05-2023,400.25
+1479,David Brown,female,Canada,,30-05-2023,
+1480,David Brown,Female,China,30,23-05-2023,100
+1481,Chen Wei,female,India,45,19-05-2023,400.25
+1482,Maria Garcia,Male,India,40,07-05-2023,300.75
+1483,Maria Garcia,Female,USA,25,08-05-2023,100
+1484,David Brown,Male,india,35,01-05-2023,100
+1485,David Brown,F,Canada,45,06-05-2023,300.75
+1486,Sara Lee,male,united states,25,13-05-2023,100
+1487,Ali Khan,female,India,45,20-05-2023,400.25
+1488,John Smith,male,china,45,18-05-2023,
+1489,Maria Garcia,Male,china,35,02-05-2023,100
+1490,David Brown,female,India,40,09-05-2023,400.25
+1491,Sara Lee,male,india,30,30-05-2023,200.5
+1492,Amit Sharma,Female,india,,13-05-2023,400.25
+1493,Sara Lee,M,China,40,19-05-2023,
+1494,Maria Garcia,Male,china,,06-05-2023,400.25
+1495,Maria Garcia,male,China,35,15-05-2023,300.75
+1496,Sara Lee,Male,china,35,14-05-2023,
+1497,John Smith,Male,Canada,35,05-05-2023,200.5
+1498,Chen Wei,female,Canada,25,02-05-2023,300.75
+1499,Maria Garcia,female,united states,,22-05-2023,400.25
+1500,Sara Lee,M,Canada,40,17-05-2023,
+1362,Maria Garcia,M,USA,45,12-05-2023,400.25
+1074,Amit Sharma,female,united states,40,19-05-2023,400.25
+1375,David Brown,Female,united states,,29-05-2023,400.25
+1156,Ali Khan,Female,USA,30,15-05-2023,400.25
+1105,Sara Lee,M,India,35,18-05-2023,300.75
+1395,Amit Sharma,male,China,25,17-05-2023,100
+1378,John Smith,M,united states,30,11-05-2023,400.25
+1125,John Smith,Female,united states,35,28-05-2023,400.25
+1069,Chen Wei,male,united states,25,25-05-2023,400.25
+1451,Maria Garcia,male,USA,,28-05-2023,100
+1010,Ali Khan,Female,india,30,18-05-2023,300.75
+1195,Ali Khan,Female,USA,35,02-05-2023,100
+1407,John Smith,female,Canada,35,20-05-2023,200.5
+1085,Sara Lee,male,China,45,24-05-2023,200.5
+1372,Sara Lee,Female,Canada,25,28-05-2023,
+1389,Amit Sharma,female,India,35,20-05-2023,400.25
+1496,Sara Lee,Male,china,35,14-05-2023,
+1031,Chen Wei,Female,India,30,17-05-2023,400.25
+1317,John Smith,Male,united states,25,24-05-2023,
+1409,Chen Wei,M,india,30,13-05-2023,400.25
